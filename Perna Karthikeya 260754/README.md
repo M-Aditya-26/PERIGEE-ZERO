@@ -1,54 +1,25 @@
-# How to Write a Good README
+# Hey there! 👋 I'm Perna Karthikeya
 
-A README should answer three questions: **What is this? Why use it? How do I start?**
+📍From Warangal, Telangana
+🎓 Aerospace Engineering
 
-## Basic Sections
+## 🌌 About Me
+I'm an aerospace engineering student interested
+in astronomy and space exploration.
 
-1. **Title and one-line description**
-2. **Installation**: what to install and the commands to run
-3. **Usage**: a short example that works
+## 🔭 My Interests
+I'm genuinely curious about almost everything related to astronomy and space science. if I need to select some domains they will include, 
+- Astrophysics
+- planetary science
+- stellar evolution or celestial mechanics,
+I love exploring the science behind the universe.
 
-Add these only if needed: features, configuration, contributing, screenshots.
+## 🎯 My Hobbies
+I'm someone whose hobbies are never really fixed! At the moment, I enjoy 
+- Watching movies
+- Playing cricket
+- Pencil Sketching
 
-## Basic Syntax
-
-````markdown
-# Project Name
-
-Short description of the project.
-
-## Installation
-
-```bash
-npm install project-name
-```
-````
-
-## Usage
-
-```python
-for i in range(67):
-   print("IITK ka tempo high hai!!!")
-```
-
-Common pieces:
-
-- `# Heading` for the title, `##` for sections
-- `` `code` `` for commands and file names
-- ` ```language ` for code blocks
-- `- item` for lists
-- `[text](link)` for links
-- `![alt](image.png)` for images
-
-## Tips
-
-- Keep sentences short.
-- Put the install and usage steps near the top.
-- Test every command on a clean machine.
-- Update the README when the project changes.
-
----
-
-# NOW WHAT TO DO?
-
-Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+## Why PERIGEE-ZERO?
+My strong interest in rocket mechanics makes the Europa Clipper mission especially fascinating to me, particularly its complex trajectory and the Earth flyby during the project that highlight the beauty of orbital dynamics.
+I'm excited to explore astronomy, learn new technical skills and the beautiful complex trajectory and contribute to this project.
