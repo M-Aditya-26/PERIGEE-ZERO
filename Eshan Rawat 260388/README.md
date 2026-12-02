@@ -7,3 +7,5 @@
 ## Interest in astro
 - Interested in maths and physics
 - Interested in how rockets actually reach the targets, hohmann transfer and all
+# File Updates
+- Updated the Notebook1, Getting Started
