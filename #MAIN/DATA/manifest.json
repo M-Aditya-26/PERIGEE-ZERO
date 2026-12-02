@@ -1,0 +1,92 @@
+{
+  "built_utc": "2026-12-02T11:57:02",
+  "tag": "pre",
+  "files": {
+    "clipper_helio_daily.csv": {
+      "rows": 2005,
+      "sha256_16": "8885b9f3e95fc428",
+      "first": "A.D. 2024-Oct-15 00:00:00.0000",
+      "last": "A.D. 2030-Apr-11 00:00:00.0000"
+    },
+    "earth_helio_daily.csv": {
+      "rows": 2039,
+      "sha256_16": "82e63a36a22c958b",
+      "first": "A.D. 2024-Oct-01 00:00:00.0000",
+      "last": "A.D. 2030-May-01 00:00:00.0000"
+    },
+    "mars_helio_daily.csv": {
+      "rows": 2039,
+      "sha256_16": "0f62c1c427849ebd",
+      "first": "A.D. 2024-Oct-01 00:00:00.0000",
+      "last": "A.D. 2030-May-01 00:00:00.0000"
+    },
+    "jupiter_helio_daily.csv": {
+      "rows": 2039,
+      "sha256_16": "a250ec1ac00cf134",
+      "first": "A.D. 2024-Oct-01 00:00:00.0000",
+      "last": "A.D. 2030-May-01 00:00:00.0000"
+    },
+    "clipper_helio_earthflyby_hourly_pre.csv": {
+      "rows": 241,
+      "sha256_16": "2108fbe94b816b87",
+      "first": "A.D. 2026-Nov-28 21:00:00.0000",
+      "last": "A.D. 2026-Dec-08 21:00:00.0000"
+    },
+    "earth_helio_earthflyby_hourly.csv": {
+      "rows": 241,
+      "sha256_16": "f16437c2a34acd85",
+      "first": "A.D. 2026-Nov-28 21:00:00.0000",
+      "last": "A.D. 2026-Dec-08 21:00:00.0000"
+    },
+    "clipper_geo_earthflyby_hourly_pre.csv": {
+      "rows": 241,
+      "sha256_16": "596c6e215f27b820",
+      "first": "A.D. 2026-Nov-28 21:00:00.0000",
+      "last": "A.D. 2026-Dec-08 21:00:00.0000"
+    },
+    "moon_geo_earthflyby_hourly.csv": {
+      "rows": 241,
+      "sha256_16": "7403ae404a793f0f",
+      "first": "A.D. 2026-Nov-28 21:00:00.0000",
+      "last": "A.D. 2026-Dec-08 21:00:00.0000"
+    },
+    "clipper_helio_marsflyby_hourly.csv": {
+      "rows": 241,
+      "sha256_16": "93da5eeca89f4b29",
+      "first": "A.D. 2025-Feb-24 18:00:00.0000",
+      "last": "A.D. 2025-Mar-06 18:00:00.0000"
+    },
+    "mars_helio_marsflyby_hourly.csv": {
+      "rows": 241,
+      "sha256_16": "efb06392976495dc",
+      "first": "A.D. 2025-Feb-24 18:00:00.0000",
+      "last": "A.D. 2025-Mar-06 18:00:00.0000"
+    },
+    "clipper_marscentric_marsflyby_hourly.csv": {
+      "rows": 241,
+      "sha256_16": "c59d60dbfd7abc33",
+      "first": "A.D. 2025-Feb-24 18:00:00.0000",
+      "last": "A.D. 2025-Mar-06 18:00:00.0000"
+    },
+    "clipper_geo_earthflyby_1min_pre.csv": {
+      "rows": 361,
+      "sha256_16": "d7dd0c732a452f3d",
+      "first": "A.D. 2026-Dec-03 16:58:00.0000",
+      "last": "A.D. 2026-Dec-03 22:58:00.0000"
+    },
+    "clipper_marscentric_marsflyby_1min.csv": {
+      "rows": 361,
+      "sha256_16": "6f8ecbd34fa2219a",
+      "first": "A.D. 2025-Mar-01 14:58:00.0000",
+      "last": "A.D. 2025-Mar-01 20:58:00.0000"
+    }
+  },
+  "earth_ca_check": {
+    "min_dist_km": 9606.571644972912,
+    "when": "A.D. 2026-Dec-03 20:15:00.0000"
+  },
+  "mars_ca_check": {
+    "min_dist_km": 4274.525809731117,
+    "when": "A.D. 2025-Mar-01 17:58:00.0000"
+  }
+}
