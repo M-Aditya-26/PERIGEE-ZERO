@@ -1,54 +1,13 @@
-# How to Write a Good README
+# Introduction:
+I am Rohneesh, first year M.Tech Student in Sustainable Energy Engineering.
 
-A README should answer three questions: **What is this? Why use it? How do I start?**
+My hobbies involve: 1. Reading Books, 2. Playing Cricket, 3. Explore the vastness of space with my telescope.
 
-## Basic Sections
+## Project Understanding:
+After attending the first two sessions, I got a glimpse of the Astro club and its approach, the project Perigee-Zero and its focus on Europa Clipper Mission study.
 
-1. **Title and one-line description**
-2. **Installation**: what to install and the commands to run
-3. **Usage**: a short example that works
-
-Add these only if needed: features, configuration, contributing, screenshots.
-
-## Basic Syntax
-
-````markdown
-# Project Name
-
-Short description of the project.
-
-## Installation
-
-```bash
-npm install project-name
+##Message:
+You guys are teaching well...keep it up^^
 ```
-````
-
-## Usage
-
-```python
-for i in range(67):
-   print("IITK ka tempo high hai!!!")
-```
-
-Common pieces:
-
-- `# Heading` for the title, `##` for sections
-- `` `code` `` for commands and file names
-- ` ```language ` for code blocks
-- `- item` for lists
-- `[text](link)` for links
-- `![alt](image.png)` for images
-
-## Tips
-
-- Keep sentences short.
-- Put the install and usage steps near the top.
-- Test every command on a clean machine.
-- Update the README when the project changes.
-
----
-
-# NOW WHAT TO DO?
-
 Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+```
