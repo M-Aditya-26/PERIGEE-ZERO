@@ -1,54 +1,15 @@
-# How to Write a Good README
+# About Me
 
-A README should answer three questions: **What is this? Why use it? How do I start?**
+Hi everyone! Sorry for the very late introduction!
 
-## Basic Sections
+I'm Yashaswini Kameswari, an M.Tech student in the Department of Space, Planetary and Astronomical Sciences and Engineering.
 
-1. **Title and one-line description**
-2. **Installation**: what to install and the commands to run
-3. **Usage**: a short example that works
+Since I'm an M.Tech student, I don't have a Bapu or Amma. Outside academics, I enjoy listening to music and occasionally doing pencil sketches.
 
-Add these only if needed: features, configuration, contributing, screenshots.
+My interest in space goes back to my childhood. I think it all started with looking at the stars. I always dreamt of becoming an astronaut! After my B.Tech, I wanted to work in a field where engineering and space come together, and that's how I ended up here in Kanpur.
 
-## Basic Syntax
+Currently, I'm working more on the instrumentation side of space rather than astronomy. However, I've always been interested in astronomy too. That's one of the reasons I joined this winter project: I wanted to explore this side of the field, learn something new, and gain some experience.
 
-````markdown
-# Project Name
+Also, apologies for missing the meetings over the past two or three days. I was travelling by train to my home. I'll catch up on whatever I've missed and try to complete the pending work by EOD. I'll start attending the meetings regularly from today.
 
-Short description of the project.
-
-## Installation
-
-```bash
-npm install project-name
-```
-````
-
-## Usage
-
-```python
-for i in range(67):
-   print("IITK ka tempo high hai!!!")
-```
-
-Common pieces:
-
-- `# Heading` for the title, `##` for sections
-- `` `code` `` for commands and file names
-- ` ```language ` for code blocks
-- `- item` for lists
-- `[text](link)` for links
-- `![alt](image.png)` for images
-
-## Tips
-
-- Keep sentences short.
-- Put the install and usage steps near the top.
-- Test every command on a clean machine.
-- Update the README when the project changes.
-
----
-
-# NOW WHAT TO DO?
-
-Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+Looking forward to learning with everyone!
