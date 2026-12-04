@@ -51,4 +51,22 @@ Common pieces:
 
 # NOW WHAT TO DO?
 
-Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+Hi! I'm Aarush. I'm from Bengaluru, and I'm from the department of electrical engineering. I love astronomy in general, and would probably like to have a career relevant to this in the future. I'm into olympiads, having won gold medals for India twice at the International Olympiad on Astronomy and Astrophysics (IOAA). 
+I liked this project cuz I like orbital mechanics, and this project aims to combine that with the computational side of Astronomy. 
+Anyways, here we go with my hall anthem :)
+sher ne dahaad di toh ulti uski faad di
+nayi nayi jo thi basi woh bastiyan ujaad di
+veer jo bana shiva toh hekdi nikal di
+maurya ki yeh jeet hai ki dushmano ne taal di
+1 2 3 4
+4 3 2 1
+everywhere we go
+people want to know
+who we are
+where we come from
+so we tell them
+we are from hall 3 
+sexy sexy hall 3
+mighty mighty hall 3
+galaxy winner hall 3
+YAYYYYYYYYYY
