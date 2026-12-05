@@ -6,3 +6,6 @@ This project, Perigee Zero, is an attempt to recreate and help track NASA's Euro
 
 ## Notebook 0
 The first code being written for this project. It encompasses the main libraries and how it will be used into our projects in the upcoming days. The libraries we have used are NumPy, Matplotlib and Pandas. The CSV file used for the data is given in the #MAIN folder.
+
+## Notebook 1
+The second notebook of this project. It includes the rocket equation, and estimates the amount of fuel the Europa Clipper would have required if it were going directly to Jupiter and not using Mars-Earth Gravity Assist.
