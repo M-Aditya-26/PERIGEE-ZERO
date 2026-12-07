@@ -21,4 +21,7 @@ Learnt python basics->
 5. Pandas dataframe
 6. Path and loading data 
 
+### Assignment 3:-
+Learnt about rocket equation, fuel share, Isp, gravity slingshots
+
 # Thank You 
