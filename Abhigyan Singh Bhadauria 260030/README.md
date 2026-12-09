@@ -52,3 +52,6 @@ Common pieces:
 # NOW WHAT TO DO?
 
 Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+Umm hiii, myself Abhigyan Singh Bhadauria. My bapu is Sanchit Shivliha. I am from Electrical Department and belong to Kanpur. My main hobbies include Sleeping, Collecting Watches, romancticizing random stuff through the life. As much as I see this project has fascinated me because maybe I was interested in Orbital Mechanics and how all of it works. Also I have quite some interest in astronomy and astrophotography. There ain't much to talk about me, I'm just a random guy. 
+Also I'm not into hall stuff much but I'm from Hall 5, Nawabs. Hall Anthem....Umm do we really need to write it, what's all the fuss about??? 
+Maybe I'll skip it hehe.
