@@ -9,3 +9,9 @@ The first code being written for this project. It encompasses the main libraries
 
 ## Notebook 1
 The second notebook of this project. It includes the rocket equation, and estimates the amount of fuel the Europa Clipper would have required if it were going directly to Jupiter and not using Mars-Earth Gravity Assist.
+
+## Notebook 2
+The third notebook in this series. Includes the vis-viva equation and the visualization of Hohmann transfer and the burn it would take for Earth-Mars transfer and Earth-Jupiter transfer
+
+## Notebook 3a and 3b
+The fourth set of notebook. It includes hyperbola flyby and actual data from Horizons.

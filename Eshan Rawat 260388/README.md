@@ -10,3 +10,5 @@
 # File Updates
 - Completed Notebook0, Getting Started
 - Completed Notebook1, Fuel Problem
+- Completed Notebook2, Orbits and Hohmann Transfers
+- Completed Notebook3a, Flyby Hyperbola and Notebook2b, Real Data
