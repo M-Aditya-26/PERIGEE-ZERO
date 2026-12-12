@@ -1,54 +1,12 @@
-# How to Write a Good README
+# INTRO
 
-A README should answer three questions: **What is this? Why use it? How do I start?**
+Hello, my name is <b>Samyak Belekar</b>.<br>
+My bapu name is Tejas Sharma.<br>
+I am from Nagpur, Maharashtra.<br>
+My department is <b>CSE (IITK)</b> .<br>
+MY hobbies are watching anime and F1 races, and playing Cricket.<br>
+<br>
 
-## Basic Sections
+# INTEREST IN ASTRONOMY
 
-1. **Title and one-line description**
-2. **Installation**: what to install and the commands to run
-3. **Usage**: a short example that works
-
-Add these only if needed: features, configuration, contributing, screenshots.
-
-## Basic Syntax
-
-````markdown
-# Project Name
-
-Short description of the project.
-
-## Installation
-
-```bash
-npm install project-name
-```
-````
-
-## Usage
-
-```python
-for i in range(67):
-   print("IITK ka tempo high hai!!!")
-```
-
-Common pieces:
-
-- `# Heading` for the title, `##` for sections
-- `` `code` `` for commands and file names
-- ` ```language ` for code blocks
-- `- item` for lists
-- `[text](link)` for links
-- `![alt](image.png)` for images
-
-## Tips
-
-- Keep sentences short.
-- Put the install and usage steps near the top.
-- Test every command on a clean machine.
-- Update the README when the project changes.
-
----
-
-# NOW WHAT TO DO?
-
-Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+I'm fascinated by the universe and the things like Black Holes, Galaxies, Aleins and the origin of the universe really interest me. I also love to study the concepts like space-time and relativity, which brings together physics and mathematics. Also. there are many questions about space and universe that humans are unable to find answers which also increase my interest in astronomy.
