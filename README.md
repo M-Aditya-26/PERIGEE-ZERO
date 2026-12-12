@@ -72,12 +72,10 @@ Rather than relying on black-box commercial software or opaque astrodynamics too
 - Aarush Mehta 260016
 - Aarush Mishra 260015
 - Abhigyan Singh Bhadauria 260030
-- Amey Shukla 260108
 - Belekar Samyak Dhananjay 260257
 - Durvasula Yashaswini Kameswari 261310007
 - Eshan Rawat 260388
 - Gaurav Goswami 260399
-- Kiran Saini 261010611
 - M Aditya 260574
 - Naman 260670
 - Ojas Jain 260707
@@ -86,11 +84,8 @@ Rather than relying on black-box commercial software or opaque astrodynamics too
 - Rishith Kyatham 260859
 - Rishith Raj Raizada 260860
 - Rohneesh Sachan 261290013
-- Saksham Arora 260900
 - Sanketh S Prabhu 260928
 - Saurabh Keshri 260956
-- Shaurya Sinha 260987
-- Sujith Ranga 260828
 - Viraj Juneja 261195
 
 ---
