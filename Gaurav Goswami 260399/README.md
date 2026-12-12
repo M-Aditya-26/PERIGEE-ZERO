@@ -24,4 +24,7 @@ Learnt python basics->
 ### Assignment 3:-
 Learnt about rocket equation, fuel share, Isp, gravity slingshots
 
+### Assignment 4:-
+Learnt about vis-viva equation, Hohmann Transfer, used Python to calculate trip time and total burn required between earth to mars and earth to jupiter, how we trade time to save fuel
+
 # Thank You 
