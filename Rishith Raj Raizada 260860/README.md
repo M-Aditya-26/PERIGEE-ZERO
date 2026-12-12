@@ -15,3 +15,6 @@ The third notebook in this series. Includes the vis-viva equation and the visual
 
 ## Notebook 3a and 3b
 The fourth set of notebook. It includes hyperbola flyby and actual data from Horizons.
+
+## Notebook 4a and 4b
+The fifth notebook set. It includes analysis of the speed of Clipper before and after the flyby, as given by NASA.
