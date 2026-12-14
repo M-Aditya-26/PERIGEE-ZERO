@@ -18,3 +18,6 @@ The fourth set of notebook. It includes hyperbola flyby and actual data from Hor
 
 ## Notebook 4a and 4b
 The fifth notebook set. It includes analysis of the speed of Clipper before and after the flyby, as given by NASA.
+
+## Final Notebook
+The sixth and the final notebook set. It contains all the summary of the main code of the project
